@@ -37,3 +37,5 @@ df = df[['year', 'gp_name', 'round', 'driver', 'constructor_name', 'grid', 'posi
          'driver_nationality', 'constructor_nationality']]
 
 df = df[df['year'] != 2021]
+
+df = df.sort_values(by=['year', 'round', 'position_order'], ascending=[False, True, True])
