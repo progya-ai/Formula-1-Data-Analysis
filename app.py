@@ -45,3 +45,6 @@ for col in ['time', 'milliseconds', 'fastest_lap_rank', 'fastest_lap_time', 'fas
 
 for col in ['fastest_lap_speed', 'fastest_lap_rank', 'milliseconds']:
     df[col] = df[col].astype(float)
+
+df.reset_index(drop=True, inplace=True)
+
