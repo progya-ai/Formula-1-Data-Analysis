@@ -48,3 +48,4 @@ for col in ['fastest_lap_speed', 'fastest_lap_rank', 'milliseconds']:
 
 df.reset_index(drop=True, inplace=True)
 
+print(df.shape)
