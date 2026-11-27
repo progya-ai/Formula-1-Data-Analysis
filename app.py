@@ -39,3 +39,6 @@ df = df[['year', 'gp_name', 'round', 'driver', 'constructor_name', 'grid', 'posi
 df = df[df['year'] != 2021]
 
 df = df.sort_values(by=['year', 'round', 'position_order'], ascending=[False, True, True])
+
+for col in ['time', 'milliseconds', 'fastest_lap_rank', 'fastest_lap_time', 'fastest_lap_speed']:
+    df[col] = df[col].replace('\\N', np.nan)
