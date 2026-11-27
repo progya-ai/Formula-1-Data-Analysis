@@ -42,3 +42,6 @@ df = df.sort_values(by=['year', 'round', 'position_order'], ascending=[False, Tr
 
 for col in ['time', 'milliseconds', 'fastest_lap_rank', 'fastest_lap_time', 'fastest_lap_speed']:
     df[col] = df[col].replace('\\N', np.nan)
+
+for col in ['fastest_lap_speed', 'fastest_lap_rank', 'milliseconds']:
+    df[col] = df[col].astype(float)
