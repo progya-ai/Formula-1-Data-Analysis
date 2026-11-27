@@ -31,3 +31,7 @@ df.rename(columns={'rank': 'fastest_lap_rank', 'name_x': 'gp_name', 'nationality
                    'name_y': 'constructor_name', 'nationality_y': 'constructor_nationality',
                    'driverRef': 'driver', 'positionOrder': 'position_order',
                    'fastestLapTime': 'fastest_lap_time', 'fastestLapSpeed': 'fastest_lap_speed'}, inplace=True)
+
+df = df[['year', 'gp_name', 'round', 'driver', 'constructor_name', 'grid', 'position_order', 'points',
+         'time', 'milliseconds', 'fastest_lap_rank', 'fastest_lap_time', 'fastest_lap_speed',
+         'driver_nationality', 'constructor_nationality']]
