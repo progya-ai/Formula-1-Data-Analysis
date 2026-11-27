@@ -26,3 +26,8 @@ df = pd.merge(df, constructors[['constructorId', 'name', 'nationality']], on = '
 
 df.drop(['number', 'position', 'positionText', 'laps', 'fastestLap', 'statusId', 'resultId',
          'raceId', 'driverId', 'constructorId'], axis=1, inplace=True)
+
+df.rename(columns={'rank': 'fastest_lap_rank', 'name_x': 'gp_name', 'nationality_x': 'driver_nationality',
+                   'name_y': 'constructor_name', 'nationality_y': 'constructor_nationality',
+                   'driverRef': 'driver', 'positionOrder': 'position_order',
+                   'fastestLapTime': 'fastest_lap_time', 'fastestLapSpeed': 'fastest_lap_speed'}, inplace=True)
