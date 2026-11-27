@@ -35,3 +35,5 @@ df.rename(columns={'rank': 'fastest_lap_rank', 'name_x': 'gp_name', 'nationality
 df = df[['year', 'gp_name', 'round', 'driver', 'constructor_name', 'grid', 'position_order', 'points',
          'time', 'milliseconds', 'fastest_lap_rank', 'fastest_lap_time', 'fastest_lap_speed',
          'driver_nationality', 'constructor_nationality']]
+
+df = df[df['year'] != 2021]
