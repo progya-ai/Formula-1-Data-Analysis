@@ -51,3 +51,5 @@ df.reset_index(drop=True, inplace=True)
 print(df.shape)
 
 print(df.info())
+
+print(df.head(10))
