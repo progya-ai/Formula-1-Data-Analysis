@@ -20,3 +20,6 @@ constructors = pd.read_csv('constructors.csv', header=0, names=[
     'constructorId', 'constructorRef', 'name', 'nationality', 'url'])
 
 
+df = pd.merge(results, races[['raceId', 'year', 'name', 'round']], on = 'raceId', how = 'left')
+df = pd.merge(df, drivers[['driverId', 'driverRef', 'nationality']], on = 'driverId', how = 'left')
+df = pd.merge(df, constructors[['constructorId', 'name', 'nationality']], on = 'constructorId', how = 'left')
